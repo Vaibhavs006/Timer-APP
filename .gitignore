@@ -1,0 +1,17 @@
+# Python bytecode and virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+
+# Xcode per-user state and build output
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+

@@ -10,7 +10,6 @@ import threading
 import time
 import re
 import winsound
-from datetime import datetime
 from pystray import Icon, Menu, MenuItem
 from PIL import Image, ImageDraw
 import sys
